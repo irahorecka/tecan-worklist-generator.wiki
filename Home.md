@@ -1,1 +1,2 @@
-![](file:///Users/irahorecka/Desktop/Harddrive_Desktop/Python/TECAN_Worklist/README/Front_cover.png)Welcome to the TECAN-DNA-Protein-Worklist-Generator wiki!
+Welcome to the TECAN-DNA-Protein-Worklist-Generator wiki!
+![alt text](https://raw.githubusercontent.com/username/projectname/branch/path/to/img.png)
