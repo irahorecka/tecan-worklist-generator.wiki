@@ -1,0 +1,17 @@
+Welcome to the TECAN DNA & Protein Worklist Generator wiki!
+
+![alt text](https://i.imgur.com/r4Y28wD.png)
+
+The worklist generator is a desktop application that rewrites DNA concentration (A260) and/or protein concentration (A280) measured on the Unchained Labs Lunatic spectrophotometer into a file read on TECAN Freedom EVOware 2.3 software. Note: This application is written specifically for Lunatic spectrophotometer files; however, additional spectrophotometer instruments could be incorporated. 
+
+#add image of lunatic and TECAN
+
+The purpose of this worklist generator is to rapidly generate unanimous sample dilutions for DNA and protein samples. For example, if you seek a DNA concentration of 200 ng.uL for 96 DNA plasmid preps that range in concentration from 300 - 500 ng.uL, this application would create a TECAN-readable worklist for automated sample dilution. The same concept applies for diluting protein samples in a high-throughput fashion.
+
+#add image of .gwl file
+
+How to navigate the application:
+
+Front Page: A prompt for selecting DNA dilution or protein dilution. A 'close' button is present for exiting the application.
+
+![alt text](https://i.imgur.com/r4Y28wD.png)
