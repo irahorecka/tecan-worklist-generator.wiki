@@ -43,7 +43,7 @@ If selected "Yes", the application will be directed to this page:
 
 This feature will allow the user to aliquot DNA sample onto a separate 96-well plate to send for Sanger sequencing to his or her sequencing company of choice. This page will also generate a sequencing order form (.csv) that is to be attached to the sequencing order.
 The following categories: sequencing company (Sequetech), volume DNA sample to be aliquoted, forward primer, reverse primer, sequence plate name, and labware will be autofilled; however the user has the freedom to change the information. 
-<b>Sequencing Company (Sequetech):</b> Desired sequencing company for DNA samples. (Currently Sequetech)
+<b>Sequencing Company (Sequetech):</b> Desired sequencing company for DNA samples. (Currently Sequetech)<br>
 <b>Volume DNA for Sequencing (uL):</b> Volume to be drawn from neat sample for sequencing.
 <b>Forward Primer Name:</b> Forward primer name or code to be processed by sequencing company.
 <b>Reverse Primer Name:</b> Reverse primer name or code to be processed by sequencing company.
