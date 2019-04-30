@@ -1,4 +1,4 @@
-<h3> Welcome to the TECAN DNA & Protein Worklist Generator wiki! <!h3>
+<h2> Welcome to the TECAN DNA & Protein Worklist Generator wiki! <!h2>
 
 ![alt text](https://i.imgur.com/r4Y28wD.png)
 
@@ -11,14 +11,19 @@ The worklist generator is a desktop application that rewrites DNA concentration 
 <i> A .xlsx summary file is generated from the Lunatic software, which is piped into the worklist generator. </i>
 ![alt text](https://i.imgur.com/wqTkGPd.png)
 
+
+
 The purpose of this worklist generator is to rapidly generate unanimous sample dilutions for DNA and protein samples. For example, if you seek a DNA concentration of 200 ng.uL for 96 DNA plasmid preps that range in concentration from 300 - 500 ng.uL, this application would create a TECAN-readable worklist for automated sample dilution. The same concept applies for diluting protein samples in a high-throughput fashion. Below is an example .gwl worklist file TECAN EVOware 2.3 reads.  
+
+
 
 ![alt text](https://i.imgur.com/ilfwhjb.png)
 
 
-<h4> How to navigate the application: </h4>
 
-Front Page: A prompt for selecting DNA dilution or protein dilution. A 'close' button is present for exiting the application.
+<h3> How to navigate the application: </h3>
+
+<b>Front Page:</b> A prompt for selecting DNA dilution or protein dilution. A 'close' button is present for exiting the application.
 
 ![alt text](https://i.imgur.com/r4Y28wD.png)
 
