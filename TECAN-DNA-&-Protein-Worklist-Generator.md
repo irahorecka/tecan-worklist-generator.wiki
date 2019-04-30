@@ -50,7 +50,7 @@ The following categories: sequencing company (Sequetech), volume DNA sample to b
 <b>Forward Primer Name:</b> Forward primer name or code to be processed by sequencing company.<br>
 <b>Reverse Primer Name:</b> Reverse primer name or code to be processed by sequencing company.<br>
 <b>Sequencing Plate Name:</b> Sequencing plate name as labeled on TECAN deck layout.<br>
-<b>Sequencing Plate Labware:</b> Sequencing plate labware name as labeled on TECAN deck layout.<br>
+<b>Sequencing Plate Labware:</b> Sequencing plate labware name as labeled on TECAN deck layout.<br><br>
 
 
 ![alt text](https://i.imgur.com/vJME1Pm.png)
