@@ -37,7 +37,7 @@ The purpose of this worklist generator is to rapidly generate unanimous sample d
 
 If selected "Yes", the application will be directed to this page:<br>
 
-![alt text](https://i.imgur.com/yl0I1kD.png)
+![alt text](https://i.imgur.com/vJME1Pm.png)
 
 
 
@@ -53,13 +53,13 @@ The following categories: sequencing company (Sequetech), volume DNA sample to b
 <b>Sequencing Plate Labware:</b> Sequencing plate labware name as labeled on TECAN deck layout.<br><br>
 
 
-![alt text](https://i.imgur.com/vJME1Pm.png)
+
 
 ![alt text](https://i.imgur.com/c55yOMw.png)
 
 ![alt text](https://i.imgur.com/iAGV9fm.png)
 
-
+![alt text](https://i.imgur.com/yl0I1kD.png)
 
 ![alt text](https://i.imgur.com/cq4wAvB.png)
 
