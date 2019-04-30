@@ -10,10 +10,10 @@ The worklist generator is a desktop application that rewrites DNA concentration 
 ![alt text](https://i.imgur.com/9q0ODSG.png) 
 
 
+<i> A .xlsx summary file is generated from the Lunatic software, which is piped into the worklist generator. </i>
 
 ![alt text](https://i.imgur.com/wqTkGPd.png)
 
-<i> A .xlsx summary file is generated from the Lunatic software, which is piped into the worklist generator. </i>
 
 
 
@@ -21,9 +21,11 @@ The purpose of this worklist generator is to rapidly generate unanimous sample d
 
 
 
+<i>Below is an example .gwl worklist file parsed by TECAN EVOware 2.3.</i>
+
 ![alt text](https://i.imgur.com/ilfwhjb.png)
 
-<i>Below is an example .gwl worklist file TECAN EVOware 2.3 reads.</i>
+
 
 
 <h3> How to navigate the application: </h3>
