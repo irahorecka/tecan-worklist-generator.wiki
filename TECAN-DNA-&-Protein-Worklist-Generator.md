@@ -37,7 +37,7 @@ The purpose of this worklist generator is to rapidly generate unanimous sample d
 
 If selected "Yes", the application will be directed to this page:<br>
 
-![alt text](https://i.imgur.com/vJME1Pm.png)
+![alt text](https://i.imgur.com/cq4wAvB.png)
 
 
 
@@ -61,7 +61,7 @@ The following categories: sequencing company (Sequetech), volume DNA sample to b
 
 ![alt text](https://i.imgur.com/yl0I1kD.png)
 
-![alt text](https://i.imgur.com/cq4wAvB.png)
+![alt text](https://i.imgur.com/vJME1Pm.png)
 
 ![alt text](https://i.imgur.com/SrtPldT.png)
 
