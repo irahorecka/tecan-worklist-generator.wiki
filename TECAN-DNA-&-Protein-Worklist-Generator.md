@@ -27,3 +27,13 @@ Front Page: A prompt for selecting DNA dilution or protein dilution. A 'close' b
 ![alt text](https://i.imgur.com/cq4wAvB.png)
 
 ![alt text](https://i.imgur.com/SrtPldT.png)
+
+![alt text](https://i.imgur.com/9q0ODSG.png)
+
+![alt text](https://i.imgur.com/wqTkGPd.png)
+
+![alt text](https://i.imgur.com/ilfwhjb.png)
+
+![alt text](https://i.imgur.com/wkKNSmY.png)
+
+![alt text](https://i.imgur.com/qSGJGb1.png)
