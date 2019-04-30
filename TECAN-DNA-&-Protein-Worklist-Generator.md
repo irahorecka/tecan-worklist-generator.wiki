@@ -36,17 +36,17 @@ The purpose of this worklist generator is to rapidly generate unanimous sample d
 
 <b>Select DNA:</b> A prompt will ask if you would like to make an extra sample plate to outsource for Sanger sequencing. (Current option is Sequetech; GeneWiz and other sequencing companies are planned for inclusion.)
 
-If selected "Yes", the application will be directed to this page:
+If selected "Yes", the application will be directed to this page:<br>
 
 ![alt text](https://i.imgur.com/yl0I1kD.png)
 
 
-This feature will allow the user to aliquot DNA sample onto a separate 96-well plate to send for Sanger sequencing to his or her sequencing company of choice. This page will also generate a sequencing order form (.csv) that is to be attached to the sequencing order.
-The following categories: sequencing company (Sequetech), volume DNA sample to be aliquoted, forward primer, reverse primer, sequence plate name, and labware will be autofilled; however the user has the freedom to change the information. 
+This feature will allow the user to aliquot DNA sample onto a separate 96-well plate to send for Sanger sequencing to his or her sequencing company of choice. This page will also generate a sequencing order form (.csv) that is to be attached to the sequencing order.<br>
+The following categories: sequencing company (Sequetech), volume DNA sample to be aliquoted, forward primer, reverse primer, sequence plate name, and labware will be autofilled; however the user has the freedom to change the information.<br>
 <b>Sequencing Company (Sequetech):</b> Desired sequencing company for DNA samples. (Currently Sequetech)<br>
-<b>Volume DNA for Sequencing (uL):</b> Volume to be drawn from neat sample for sequencing.
-<b>Forward Primer Name:</b> Forward primer name or code to be processed by sequencing company.
-<b>Reverse Primer Name:</b> Reverse primer name or code to be processed by sequencing company.
+<b>Volume DNA for Sequencing (uL):</b> Volume to be drawn from neat sample for sequencing.<br>
+<b>Forward Primer Name:</b> Forward primer name or code to be processed by sequencing company.<br>
+<b>Reverse Primer Name:</b> Reverse primer name or code to be processed by sequencing company.<br>
 
 
 ![alt text](https://i.imgur.com/vJME1Pm.png)
