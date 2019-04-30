@@ -10,13 +10,16 @@ The worklist generator is a desktop application that rewrites DNA concentration 
 ![alt text](https://i.imgur.com/9q0ODSG.png) 
 
 
+
 <i> A .xlsx summary file is generated from the Lunatic software, which is piped into the worklist generator. </i>
 
 ![alt text](https://i.imgur.com/wqTkGPd.png)
 
 
 
-The purpose of this worklist generator is to rapidly generate unanimous sample dilutions for DNA and protein samples. For example, if you seek a DNA concentration of 200 ng.uL for 96 DNA plasmid preps that range in concentration from 300 - 500 ng.uL, this application would create a TECAN-readable worklist for automated sample dilution. The same concept applies for diluting protein samples in a high-throughput fashion. Below is an example .gwl worklist file TECAN EVOware 2.3 reads.  
+The purpose of this worklist generator is to rapidly generate unanimous sample dilutions for DNA and protein samples. For example, if you seek a DNA concentration of 200 ng.uL for 96 DNA plasmid preps that range in concentration from 300 - 500 ng.uL, this application would create a TECAN-readable worklist for automated sample dilution. The same concept applies for diluting protein samples in a high-throughput fashion. 
+
+<i>Below is an example .gwl worklist file TECAN EVOware 2.3 reads.</i>
 
 
 
@@ -30,6 +33,10 @@ The purpose of this worklist generator is to rapidly generate unanimous sample d
 
 ![alt text](https://i.imgur.com/r4Y28wD.png)
 
+
+<b>Select DNA:</b> A prompt will ask if you would like to make an extra sample plate to outsource for Sanger sequencing. (Current option is Sequetech; GeneWiz and other sequencing companies are planned for inclusion.)
+
+If selected "Yes", the application will be directed to this page:
 
 ![alt text](https://i.imgur.com/vJME1Pm.png)
 
