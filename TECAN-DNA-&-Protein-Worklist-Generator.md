@@ -38,13 +38,24 @@ The purpose of this worklist generator is to rapidly generate unanimous sample d
 
 If selected "Yes", the application will be directed to this page:
 
+![alt text](https://i.imgur.com/yl0I1kD.png)
+
+
+This feature will allow the user to aliquot DNA sample onto a separate 96-well plate to send for Sanger sequencing to his or her sequencing company of choice. This page will also generate a sequencing order form (.csv) that is to be attached to the sequencing order.
+The following categories: sequencing company (Sequetech), volume DNA sample to be aliquoted, forward primer, reverse primer, sequence plate name, and labware will be autofilled; however the user has the freedom to change the information. 
+<b>Sequencing Company (Sequetech):</b> Desired sequencing company for DNA samples. (Currently Sequetech)
+<b>Volume DNA for Sequencing (uL):</b> Volume to be drawn from neat sample for sequencing.
+<b>Forward Primer Name:</b> Forward primer name or code to be processed by sequencing company.
+<b>Reverse Primer Name:</b> Reverse primer name or code to be processed by sequencing company.
+
+
 ![alt text](https://i.imgur.com/vJME1Pm.png)
 
 ![alt text](https://i.imgur.com/c55yOMw.png)
 
 ![alt text](https://i.imgur.com/iAGV9fm.png)
 
-![alt text](https://i.imgur.com/yl0I1kD.png)
+
 
 ![alt text](https://i.imgur.com/cq4wAvB.png)
 
