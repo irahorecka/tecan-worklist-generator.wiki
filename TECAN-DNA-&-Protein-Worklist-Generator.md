@@ -59,8 +59,12 @@ The following categories: sequencing company (Sequetech), volume DNA sample to b
 
 
 Click "Submit" and the application will be directed to this page:<br>
-<i>Note</i>: The user may navigate back to any previous page to modify input information.
+<i>Note</i>: The user may navigate back to any previous page to modify input information.<br><br>
 ![alt text](https://i.imgur.com/c55yOMw.png)
+<br>
+Again, the user has freedom to change any default text, whether DNA concentration, product volume, starting well, labware name, etc. <br><br>
+
+Click "Submit" when all fields are filled. All information provided will be accounted for in the worklist generator. <br><br>
 
 ![alt text](https://i.imgur.com/SrtPldT.png)
 
