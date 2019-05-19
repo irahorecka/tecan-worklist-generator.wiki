@@ -39,8 +39,8 @@ The purpose of this worklist generator is to rapidly generate unanimous sample d
 
 ![alt text](https://i.imgur.com/vJME1Pm.png)
 
-If selected "Yes", the application will be directed to this page:<br>
-If selected "No", the application will direct you to the dilution page:
+If selected "Yes", the application will be directed to this page [SeqYes]:<br>
+If selected "No", the application will direct you to the dilution page [DNAFront]:
 
 ![alt text](https://i.imgur.com/cq4wAvB.png)
 
@@ -66,11 +66,13 @@ Click "Submit" and the application will be directed to this page:<br>
 
 ![alt text](https://i.imgur.com/iAGV9fm.png)
 
+![alt text](https://i.imgur.com/SrtPldT.png)
+
 ![alt text](https://i.imgur.com/yl0I1kD.png)
 
 
 
-![alt text](https://i.imgur.com/SrtPldT.png)
+
 
 
 
