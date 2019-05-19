@@ -37,7 +37,10 @@ The purpose of this worklist generator is to rapidly generate unanimous sample d
 
 <b>Select DNA:</b> A prompt will ask if you would like to make an extra sample plate to outsource for Sanger sequencing. (Current option is Sequetech; GeneWiz and other sequencing companies are planned for inclusion.)
 
+![alt text](https://i.imgur.com/vJME1Pm.png)
+
 If selected "Yes", the application will be directed to this page:<br>
+If selected "No", the application will direct you to the dilution page:
 
 ![alt text](https://i.imgur.com/cq4wAvB.png)
 
@@ -56,14 +59,16 @@ The following categories: sequencing company (Sequetech), volume DNA sample to b
 
 
 
-
 ![alt text](https://i.imgur.com/c55yOMw.png)
+
+Click "Submit" and the application will be directed to this page:<br>
+<i>Note</i>: The user may navigate back to any previous page to modify input information.
 
 ![alt text](https://i.imgur.com/iAGV9fm.png)
 
 ![alt text](https://i.imgur.com/yl0I1kD.png)
 
-![alt text](https://i.imgur.com/vJME1Pm.png)
+
 
 ![alt text](https://i.imgur.com/SrtPldT.png)
 
