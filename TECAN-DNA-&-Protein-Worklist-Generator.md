@@ -64,22 +64,22 @@ Click "Submit" and the application will be directed to this page:<br>
 <br>
 Again, the user has freedom to change any default text, whether DNA concentration, product volume, starting well, labware name, etc. <br><br>
 
-Click "Submit" when all fields are filled. All information provided will be accounted for in the worklist generator. <br><br>
-
 ![alt text](https://i.imgur.com/SrtPldT.png)
-
+<br>
+Click "Submit" when all fields are filled. All information provided will be accounted for in the DNA worklist generator. <br><br>
 
 ![alt text](https://i.imgur.com/iAGV9fm.png)
+<br><br>
 
+<b>Front Page:</b> <br>
 
-
+![alt text](https://i.imgur.com/r4Y28wD.png)
+<br><br>
+<b>Select Protein:</b> Similar to the DNA worklist generator page, the protein front page will appear. Unlike the DNA worklist front page, there are no user inputs for TECAN elution volume and diluent type. Similar to DNA front page, though text is filled by default, the user may tailor the information to his or her need. 
+<br><br>
+Click "Submit" when all fields are filled. All information provided will be accounted for in the protein worklist generator. <br><br>
 ![alt text](https://i.imgur.com/yl0I1kD.png)
-
-
-
-
-
-
+<br>
 
 ![alt text](https://i.imgur.com/wkKNSmY.png)
 
